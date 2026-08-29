@@ -1,0 +1,8 @@
+{
+  "name": "Remix MANHWAS — Digital Comics Discovery \u0026 Reader",
+  "description": "A premium digital platform for discovering, tracking, and reading manhwa and webcomics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
